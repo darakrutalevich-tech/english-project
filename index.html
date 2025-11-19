@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newborn Registration</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <header id="header" class="glass-header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-baby"></i>
+                <span>BabyRegister</span>
+            </div>
+
+            <div class="header-controls">
+                <div class="select-group">
+                    <label>Region</label>
+                    <select id="regionSelect" class="glass-select">
+                        <option value="">Choose Region</option>
+                        <option value="brest">Brest</option>
+                        <option value="vitebsk">Vitebsk</option>
+                        <option value="gomel">Gomel</option>
+                        <option value="grodno">Grodno</option>
+                        <option value="minsk">Minsk</option>
+                        <option value="mogilev">Mogilev</option>
+                    </select>
+                </div>
+
+                <div class="select-group">
+                    <label>District</label>
+                    <select id="districtSelect" disabled class="glass-select">
+                        <option value="">Choose District</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-info">
+            <div class="address-card" id="addressDisplay">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <div class="label">Selected Location</div>
+                    <div class="value">Choose region and district</div>
+                </div>
+            </div>
+
+            <div class="registry-card" id="registryOffice">
+                <i class="fas fa-building"></i>
+                <div>
+                    <div class="label">Registry Office</div>
+                    <div class="value">Information will appear here</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main  id="main">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Welcome Your Little One
+                    <span class="gradient-text">with Ease</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Modern newborn registration that puts family first. Simple, fast, and completely stress-free.
+                </p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Save Time</h3>
+                        <p>Complete registration in minutes from home</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>No Paperwork</h3>
+                        <p>Digital process eliminates queues and forms</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Secure & Safe</h3>
+                        <p>Your data is protected with encryption</p>
+                    </div>
+                </div>
+
+                <div class="cta-buttons">
+                    <button class="cta-btn primary" id="registerChildBtn">
+                        <i class="fas fa-child"></i>
+                        Register Birth
+                    </button>
+                    <button class="cta-btn secondary" id="registerResidenceBtn">
+                        <i class="fas fa-home"></i>
+                        Register Residence
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-certificate"></i>
+                    <span>Birth Certificate</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-passport"></i>
+                    <span>Documents</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-heart"></i>
+                    <span>Family</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer  id="footer" class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Get in Touch</h4>
+                <div class="contact-list">
+                    <a href="tel:+375297698885" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        +375 (29) 769-88-85
+                    </a>
+                    <a href="tel:+375447353575" class="contact-link">
+                        <i class="fas fa-mobile-alt"></i>
+                        +375 (44) 735-35-75
+                    </a>
+                    <a href="tel:+375447834202" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        +375 (44) 783-42-02
+                    </a>
+                    <a href="tel:+375447869771" class="contact-link">
+                        <i class="fas fa-mobile-alt"></i>
+                        +375 (44) 786-97-71
+                    </a>
+                    <a href="mailto:bestteam@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        bestteam@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-grid">
+                    <a href="https://www.instagram.com/gerallexa" target="_blank" class="social-card">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://t.me/choidasha" target="_blank" class="social-card">
+                        <i class="fab fa-telegram"></i>
+                        <span>Telegram</span>
+                    </a>
+                    <a href="https://vk.com/nikaelison" target="_blank" class="social-card">
+                        <i class="fab fa-vk"></i>
+                        <span>VKontakte</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="link-list">
+                    <a href="#header">Address</a>
+                    <a href="#main">Main info</a>
+                    <a href="#footer">Contacts</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 BabyRegister. Making family beginnings beautiful.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Birth Registration -->
+    <div id="birthModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Birth Registration</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <form id="birthForm" class="modal-form">
+                <div class="form-group">
+                    <label for="fullName">Full name *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Surname Name Fullname" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="phoneNumber">Phone number *</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="+375 (XX) XXX-XX-XX">
+                </div>
+    
+                <div class="form-group">
+                    <label for="motherId">Mother's identification number *</label>
+                    <input type="text" id="motherId" name="motherId" maxlength="14" minlength="14" pattern="[A-Za-z0-9]{14}"
+                        required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="fatherId">Father's identification number *</label>
+                    <input type="text" id="fatherId" name="fatherId" maxlength="14" minlength="14" pattern="[A-Za-z0-9]{14}"
+                        required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="marriageCert">Marriage certificate number *</label>
+                    <input type="text" id="marriageCert" name="marriageCert" placeholder="111111" pattern="\d{6}"
+                        maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="motherBirthCert">Mother's birth certificate number *</label>
+                    <input type="text" id="motherBirthCert" name="motherBirthCert" placeholder="111111" pattern="\d{6}"
+                        maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="fatherBirthCert">Father's birth certificate number *</label>
+                    <input type="text" id="fatherBirthCert" name="fatherBirthCert" placeholder="111111" pattern="\d{6}"
+                        maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="hospitalCert">Birth certificate number from the maternity hospital *</label>
+                    <input type="text" id="hospitalCert" name="hospitalCert" placeholder="111111" pattern="\d{6}"
+                        maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label>Region *</label>
+                    <div class="selected-region" id="selectedRegionDisplay">
+                        Please select region and district first
+                    </div>
+                </div>
+    
+                <div class="form-footer">
+                    <p class="agreement-text">By clicking the button, you agree to the terms of personal data.</p>
+                    <button type="submit" class="submit-btn">Submit an application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Modal for Residence Registration -->
+    <div id="residenceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Residence Registration</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <form id="residenceForm" class="modal-form">
+                <div class="form-group">
+                    <label for="childFullName">Child's Full name *</label>
+                    <input type="text" id="childFullName" name="childFullName" placeholder="Surname Name Fullname" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="phoneNumber">Phone number *</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="+375 (XX) XXX-XX-XX">
+                </div>
+    
+                <!-- Новые поля -->
+                <div class="form-group">
+                    <label for="residenceMotherId">Mother's identification number *</label>
+                    <input type="text" id="residenceMotherId" name="residenceMotherId" maxlength="14" minlength="14"
+                        pattern="[A-Za-z0-9]{14}" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="residenceFatherId">Father's identification number *</label>
+                    <input type="text" id="residenceFatherId" name="residenceFatherId" maxlength="14" minlength="14"
+                        pattern="[A-Za-z0-9]{14}" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="residenceMarriageCert">Marriage certificate number *</label>
+                    <input type="text" id="residenceMarriageCert" name="residenceMarriageCert" placeholder="111111"
+                        pattern="\d{6}" maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="birthCertificate">Birth certificate number *</label>
+                    <input type="text" id="birthCertificate" name="birthCertificate" placeholder="111111" pattern="\d{6}"
+                        maxlength="6" minlength="6" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="address">Full Address *</label>
+                    <input type="text" id="address" name="address" placeholder="Street, House, Apartment" required>
+                </div>
+    
+                <div class="form-group">
+                    <label>Registration Region *</label>
+                    <div class="selected-region" id="selectedResidenceRegion">
+                        Please select region and district first
+                    </div>
+                </div>
+    
+                <div class="form-footer">
+                    <p class="agreement-text">By clicking the button, you agree to the terms of personal data.</p>
+                    <button type="submit" class="submit-btn">Submit an application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Your application has been accepted for review!</h3>
+            <p>Stay in touch!</p>
+            <button class="success-btn">OK</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
